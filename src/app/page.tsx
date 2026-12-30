@@ -154,7 +154,7 @@ export default function Home() {
         {
           name: "AWT020",
           description:
-            "aPD1-IL-2c (AWT020) is a targeted fusion protein comprised of an anti-PD1 antibody linked to a potency optimized IL-2Na The IL-2Na component of the fusion protein has been engineered to have low systemic toxicity. The anti-PD1 antibody component not only serves to block the interaction between PD1 and PD-L1 but also functions to selectively deliver the potency optimized IL-2Na to PD1+ T cells within the tumor microenvironment. In preclinical studies, aPD1-IL-2c demonstrated superior single-agent antitumor activity with robust immunological memory accompanied by preferential activation and expansion of functional intratumoral T cells. The antitumor activity of aPD1-IL-2c is driven by CD8+ T cells. In contrast to competitors’ products, aPD1-IL-2c is devoid of NK cell dependent toxicity. In non-human primates, aPD1-IL-2c is well tolerated at dose levels that support the clinical plan. World-wide rights are available for partnership.",
+            "AWT020 is being evaluated in two clinical studies. AWT020-001, the Phase 1/2 first-in-human study, is conducted in Australia by Anwita Biosciences Australia Pty Ltd in collaboration with Anwita's US team. Study AWT020-002 is conducted by Anwita Biosciences, Inc. in the United States.",
           target: "PD-1 and IL-2",
           indication: "NSCLC, GI and gynecological cancers",
           progress: 0.97,

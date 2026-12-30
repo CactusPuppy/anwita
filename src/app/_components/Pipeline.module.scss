@@ -1,8 +1,8 @@
 @use "sass:math" as math;
 @reference "tailwindcss";
 
-$primary: #0070C0;
-$border: #2E89CA;
+$primary: #0070c0;
+$border: #2e89ca;
 
 .pipelines {
   border-top: 2px solid $border;
@@ -17,12 +17,15 @@ $border: #2E89CA;
   font-size: clamp(10px, 1.5vw, 1.25rem);
   line-height: 1.2;
 
-  @media (min-width: theme('screens.md')) {
-    grid-template-columns: 6fr 5fr 5fr [progress-start] repeat(2, 4fr) repeat(2, 5fr);
+  @media (min-width: theme("screens.md")) {
+    grid-template-columns: 6fr 5fr 5fr [progress-start] repeat(2, 4fr) repeat(
+        2,
+        5fr
+      );
   }
   // Indication show-hide
   & > div:nth-child(3) {
-    @media (max-width: theme('screens.md')) {
+    @media (max-width: theme("screens.md")) {
       display: none;
     }
   }
@@ -42,13 +45,14 @@ $border: #2E89CA;
 
     // Graph header reformat
     & > div:nth-child(4) {
-      @media (min-width: theme('screens.md')) {
+      @media (min-width: theme("screens.md")) {
         display: none;
       }
     }
 
-    & > div:nth-child(5), & > div:nth-child(6) {
-      @media (max-width: theme('screens.md')) {
+    & > div:nth-child(5),
+    & > div:nth-child(6) {
+      @media (max-width: theme("screens.md")) {
         display: none;
       }
     }
@@ -76,7 +80,7 @@ $border: #2E89CA;
 
 .pipelines__row__name--no-info {
   grid-column: 1 / 3;
-  @media (min-width: theme('screens.md')) {
+  @media (min-width: theme("screens.md")) {
     grid-column: 1 / 4;
   }
 }
@@ -107,7 +111,6 @@ $border: #2E89CA;
     }
   }
 
-
   &__partner-logo {
     position: absolute;
     display: block;
@@ -117,7 +120,7 @@ $border: #2E89CA;
     max-height: 8vw;
     max-width: 3rem;
     transform: translate(100%, -50%);
-    @media (min-width: theme('screens.md')) {
+    @media (min-width: theme("screens.md")) {
       max-width: none;
     }
 
@@ -154,7 +157,7 @@ $border: #2E89CA;
   grid-template-columns: repeat(3, 1fr);
   height: 100%;
 
-  @media (min-width: theme('screens.md')) {
+  @media (min-width: theme("screens.md")) {
     grid-template-columns: repeat(2, 4fr) repeat(2, 5fr);
   }
 
@@ -168,7 +171,7 @@ $border: #2E89CA;
 
   // Graph reformat
   div:first-child {
-    @media (max-width: theme('screens.md')) {
+    @media (max-width: theme("screens.md")) {
       display: none;
     }
   }
@@ -177,9 +180,10 @@ $border: #2E89CA;
 @for $i from 1 through 100 {
   $bar-length: $i;
   .pipelines__row__progress-bar__#{$bar-length} {
-    width: (clamp(0, $bar-length, 50) * math.div(2, 3) * 1%) + (clamp(0, $bar-length - 50, 50) * math.div(4, 3) * 1%);
+    width: (clamp(0, $bar-length, 50) * math.div(2, 3) * 1%) +
+      (clamp(0, $bar-length - 50, 50) * math.div(4, 3) * 1%);
     @if $i < 50 {
-      @media (max-width: theme('screens.md')) {
+      @media (max-width: theme("screens.md")) {
         & .pipelines__row__progress-bar__label {
           left: unset;
           right: 0;
@@ -192,8 +196,12 @@ $border: #2E89CA;
         }
       }
     }
-    @media (min-width: theme('screens.md')) {
-      width: (clamp(0, $bar-length, 50) * math.div(8, 9) + clamp(0, $bar-length - 50, 50) * math.div(10, 9)) * 1%;
+    @media (min-width: theme("screens.md")) {
+      width: (
+          clamp(0, $bar-length, 50) * math.div(8, 9) +
+            clamp(0, $bar-length - 50, 50) * math.div(10, 9)
+        ) *
+        1%;
     }
   }
 }
@@ -203,14 +211,49 @@ $border: #2E89CA;
   display: inline-block;
   margin-left: 2rem;
   font-weight: bold;
+  interpolate-size: allow-keywords;
 
-  & > summary {
-    margin-left: 1rem;
+  & > button {
+    margin-left: 0.25rem;
+    list-style-type: disclosure-closed;
+
+    &:has(~ :popover-open) {
+      list-style-type: disclosure-open;
+    }
   }
 
   & > summary > p {
-    @media (min-width: theme('screens.md')) {
+    @media (min-width: theme("screens.md")) {
       display: none;
+    }
+  }
+}
+
+.program__name_description {
+  font-weight: initial;
+
+  transition:
+    display 0.25s allow-discrete,
+    opacity 0.25s;
+  transition-behavior: allow-discrete;
+  opacity: 0;
+  top: anchor(bottom);
+  left: anchor(left);
+  margin-block-start: 0.5em;
+  z-index: 1;
+
+  &:popover-open {
+    position: absolute;
+    margin: 0;
+    inset: auto;
+    top: anchor(bottom);
+    left: anchor(left);
+    margin-block-start: 0.5em;
+    opacity: 1;
+
+    @starting-style {
+      display: grid;
+      opacity: 0;
     }
   }
 }
