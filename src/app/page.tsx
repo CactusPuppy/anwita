@@ -259,6 +259,35 @@ export default function Home() {
         "Dr. Cheni Kwok is a senior biopharmaceutical executive with broad operational expertise who has executed over 150 transactions including M&A, strategic partnerships, licensing, divestitures, spin-offs and project financing. Dr. Kwok is the Founder and Managing Partner of Linear Dreams LLC, a management consultancy for the life sciences industry. The firm’s engagements include a broad range of business and corporate development activities for over 50 clients in the United States, Europe and Asia.  Prior to founding Linear Dreams, Dr. Kwok served as Senior Vice President, Corporate Development at Poniard Pharmaceuticals Inc., Director of Business Development at Celera Genomics Inc., Associate Director of Business Development at Exelixis Inc. and in various research management, technology assessment and alliance management roles at SmithKline Beecham plc (now GlaxoSmithKline plc).  Dr. Kwok received a bachelor's degree with first class honors in biotechnology from Imperial College London, UK, a Ph.D. in human molecular genetics from the University of Cambridge, UK and has earned the Certified Licensing Professional credential. At present, Dr. Kwok is serving on the Board of Directors of the Chinese-American Biopharmaceutical Society.",
     },
   ];
+  const ausPeople: Person[] = [
+    {
+      id: "1",
+      name: "Ziyang Zhong",
+      imageURL: "/assets/people/zzhong-sq.webp",
+      qualifications: "Ph.D.",
+      position: "Director",
+      biography:
+        "Dr. Zhong is the founder and Chief Executive Office. He is an accomplished drug developer with 30 years of experience in biotechnology industry. He has deep expertise in drug development, which spans multiple therapeutic modalities and different phases of development. Before starting Anwita Biosciences, he was the VP of Research at Henlix, Inc., where he oversaw new drug discovery programs in their Fremont, CA research facility. He also guided downstream process development for Henlix's parent company, Henlius Biotechnology, in Shanghai, China. Before joining Henlix, Dr. Zhong was Director of Molecular Pharmacology at Ardelyx, where he oversaw the development of its APECCS Assay system, a functional ex vivo human intestinal epithelial system for high fidelity drug screening. Dr. Zhong also served as Director of Protein Sciences at Catalyst, Inc. Throughout his career, Dr. Zhong plays various roles in the development of several FDA approved drugs, including Natrecor®, IBSRELA®, and Vectibix®, as well as trastuzumab and rituximab biosimilars (approved in China and EU). Dr. Zhong received his Ph.D. from Texas A&M University in 1991. After completing his postdoctoral research at Scripps Research Institute, he joined Scios to start his biotech career. His experiences cover preclinical pharmacology, process development, and regulatory filings in the US, China, and Taiwan. Dr. Zhong is the co-authors of over 20 scientific publications.",
+    },
+    {
+      id: "2",
+      name: "Eugene Liu",
+      imageURL: "/assets/people/eliu-sq.webp",
+      qualifications: "M.D.",
+      position: "Director",
+      biography:
+        "Dr. Liu, who is a certified internist and hematologist-oncologist, is the Chief Medical Officer. He graduated from Taipei Medical University (TMU), finished his residency training in Internal Medicine in Taiwan, and earned a PhD of Pathobiology in the Department of Pathology at University of Minnesota. He later completed the hematology/oncology fellowship training in the Division of Hematology, Oncology and Transplantation at University of Minnesota Fairview Hospital. During his fellowship training, Dr. Liu won a CALGB fellowship award. He later joined the faculty of Graduate Institute of Clinical Medicine at Taipei Medical University as professor and physician, where he conducted multiple cancer studies at Wanfang Medical Center from 2002 to 2015. Prior to Anwita, he served as the Chief Medical Officer and Vice President of Henlix Biotech, a subsidiary of Shanghai Henlius Biotech, in charge of the clinical development of multiple biosimilars and innovative monoclonal antibodies in the US, Europe, China, Taiwan, and Australia.  Dr. Liu is a member of ESMO, ASCO, Taiwan Oncology Society, the Hematology Society of Taiwan, and Taiwan Society of Cancer Palliative Medicine.",
+    },
+    {
+      id: "3",
+      name: "Johan van Wyk",
+      imageURL: "",
+      qualifications: "",
+      position: "Australian Resident Director",
+      biography:
+        "Johan has served as Resident Director of Anwita Biosciences Australia since June 2024 and also supports the company as an R&D consultant. Based in Australia, he provides strategic and operational input into AWT020 development in Australia, working with the CRO and with the Anwita team in the US, and brings that clinical insight to the board's decision-making. He chairs the board and guides the board through Australian compliance requirements. Johan has more than 25 years of clinical research experience in Australia and South Africa, with senior roles at IQVIA, Southern Star Research, Novotech and Quintiles. His expertise spans clinical operations, biometrics, data management, biostatistics, medical writing and pharmacokinetics. Johan holds a BSc (Hons) from the University of the Free State and is a member of the Association of Regulatory and Clinical Scientists.",
+    },
+  ];
   // TODO: When adding Supabase, add data fetching here
 
   return (
@@ -398,6 +427,10 @@ export default function Home() {
               Our Leadership
             </h1>
             <People people={people} />
+            <h2 className="mt-6 mb-6 text-center text-3xl font-semibold">
+              Anwita Biosciences Australia Pty Ltd
+            </h2>
+            <People people={ausPeople} />
           </div>
 
           <hr className="my-3 h-px border-1 border-gray-400"></hr>
