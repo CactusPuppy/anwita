@@ -263,7 +263,7 @@ export default function Home() {
     {
       id: "1",
       name: "Ziyang Zhong",
-      imageURL: "/assets/people/zzhong-sq.webp",
+      imageURL: "",
       qualifications: "Ph.D.",
       position: "Director",
       biography:
@@ -272,7 +272,7 @@ export default function Home() {
     {
       id: "2",
       name: "Eugene Liu",
-      imageURL: "/assets/people/eliu-sq.webp",
+      imageURL: "",
       qualifications: "M.D.",
       position: "Director",
       biography:

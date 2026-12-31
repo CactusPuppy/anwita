@@ -15,22 +15,16 @@ const PersonCard: React.FC<{ person: Person }> = ({ person }) => {
   return (
     <Dialog.Root>
       <Dialog.Trigger className="m-2 flex w-52 flex-initial flex-col items-center justify-center rounded bg-gray-200 p-2 text-center hover:bg-gray-400">
-        <div className="inset-0 overflow-hidden rounded-sm object-contain pb-3">
-          {person.imageURL && (
+        {person.imageURL && (
+          <div className="inset-0 overflow-hidden rounded-sm object-contain pb-3">
             <Image
               src={person.imageURL}
               width={200}
               height={200}
               alt={person.name}
             />
-          )}
-          {!person.imageURL && (
-            <div className="flex size-[190px] flex-col items-center justify-end gap-3 bg-gray-300">
-              <div className="size-[60px] rounded-full bg-gray-100" />
-              <div className="h-[55px] w-[125px] rounded-[9999px_9999px_0_0] bg-gray-100" />
-            </div>
-          )}
-        </div>
+          </div>
+        )}
         <div className="font-bold">
           <ReactMarkdown>
             {`${person.name}, ${person.qualifications}`}
