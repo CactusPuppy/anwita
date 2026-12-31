@@ -241,6 +241,7 @@ $border: #2e89ca;
   left: anchor(left);
   margin-block-start: 0.5em;
   z-index: 1;
+  max-width: 80ch;
 
   &:popover-open {
     position: absolute;
